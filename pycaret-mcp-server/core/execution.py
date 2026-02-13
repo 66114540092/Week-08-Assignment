@@ -1,5 +1,8 @@
 """
-Secure execution of PyCaret code
+โมดูลสำหรับการรันโค้ด PyCaret อย่างปลอดภัย
+ตรวจสอบและป้องกันโค้ดที่เป็นอันตราย
+
+ส่วนหนึ่งของ PyCaret MCP Server - Week 08 Assignment
 """
 
 import logging
@@ -14,18 +17,18 @@ logger = logging.getLogger(__name__)
 
 def validate_code(code: str) -> tuple[bool, str]:
     """
-    Validate code for security issues
+    ตรวจสอบโค้ดเพื่อหาช่องโหว่ด้านความปลอดภัย
     
     Args:
-        code: Python code to validate
+        code: โค้ด Python ที่ต้องการตรวจสอบ
         
     Returns:
-        Tuple of (is_valid, error_message)
+        Tuple (ผ่านการตรวจสอบหรือไม่, ข้อความ error)
     """
-    # Check for blocked functions
+    # ตรวจสอบฟังก์ชันที่ถูกบล็อก
     for blocked in BLOCKED_FUNCTIONS:
         if blocked in code:
-            return False, f"Blocked function '{blocked}' detected in code"
+            return False, f"พบฟังก์ชันที่ไม่อนุญาต '{blocked}' ในโค้ด"
     
     return True, ""
 

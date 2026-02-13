@@ -1,6 +1,8 @@
 """
-PyCaret MCP Server
-Adapted from pandas-mcp-server for PyCaret functionality
+PyCaret MCP Server - เซิร์ฟเวอร์ MCP สำหรับ PyCaret
+
+พัฒนาขึ้นเพื่อให้ AI Agent ใช้งาน PyCaret ผ่าน Model Context Protocol
+ดัดแปลงจาก pandas-mcp-server สำหรับ Week 08 Assignment
 """
 
 import logging

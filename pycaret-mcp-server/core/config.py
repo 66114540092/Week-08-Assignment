@@ -1,5 +1,8 @@
 """
-Configuration settings for PyCaret MCP Server
+การตั้งค่าสำหรับ PyCaret MCP Server
+กำหนดค่าความปลอดภัย, logging, และข้อจำกัดการทำงาน
+
+Week 08 Assignment - Data Science Toolbox
 """
 
 import os

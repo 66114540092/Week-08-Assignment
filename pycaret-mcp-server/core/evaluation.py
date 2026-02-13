@@ -1,5 +1,8 @@
 """
-Model evaluation and visualization
+โมดูลสำหรับการประเมินและวิเคราะห์โมเดล
+สร้างกราฟและ metrics เพื่อประเมินประสิทธิภาพ
+
+Week 08 Assignment - PyCaret MCP Server
 """
 
 import logging
